@@ -116,3 +116,20 @@ GitHub Actions also runs the unit tests and sample analysis on pushes and pull r
 ### Run the notebook from a fresh clone
 
 The notebook now runs with the included **synthetic** sample dataset, so you can demonstrate the workflow without downloading the original data. For the full project analysis, supply the original ZIP archive described above. The sample output must not be presented as the original dataset's findings.
+
+
+## 📸 Dashboard & Chart Gallery
+
+The following charts are included in this repository and illustrate the original analysis outputs:
+
+![Monthly revenue trend](monthly%20revenue%20trend.png)
+
+![Revenue by category](revenue%20by%20category.png)
+
+![Revenue by region](revenue%20by%20region.png)
+
+![Top 10 products by sales](top%2010%20product%20by%20sales.png)
+
+![Top 10 states by revenue](top10%20states%20by%20revenue.png)
+
+![Bottom 10 products by sales](bottom%2010%20product%20by%20sales.png)
