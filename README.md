@@ -49,3 +49,64 @@ A Python-based exploratory data analysis project using the Superstore Sales data
 
 ---
 If you find this project useful, feel free to explore the repository and share feedback.
+
+
+## Run the Python analysis locally
+
+A reproducible command-line version of the analysis is included alongside the original notebook. It runs with Python and a CSV file, creates a KPI summary, and exports charts.
+
+### 1. Set up the environment
+
+```bash
+git clone https://github.com/aruthra03v30/Sales_Performance_Analysis.git
+cd Sales_Performance_Analysis
+python -m venv .venv
+```
+
+Activate the environment:
+
+**Windows**
+```bash
+.venv\\Scripts\\activate
+```
+
+**macOS / Linux**
+```bash
+source .venv/bin/activate
+```
+
+Install the dependencies:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### 2. Run with the included sample data
+
+```bash
+python sales_analysis.py --input data/sample_sales.csv --output outputs
+```
+
+The command creates `outputs/summary.json` and chart images. The included sample CSV is **synthetic demonstration data**, not the original project dataset and not the source of the headline findings above.
+
+### 3. Run with the full project dataset
+
+Provide your own authorized CSV containing these columns:
+
+`Order_ID`, `Order_Date`, `Customer_ID`, `Region`, `Category`, `Product_Name`, `State`, and `Sales`.
+
+Then run:
+
+```bash
+python sales_analysis.py --input path/to/your_sales_data.csv --output outputs
+```
+
+The original notebook was created in Google Colab and expects an uploaded ZIP archive containing `superstore_final_dataset (1).csv`. That archive is not included in this repository, so obtain the dataset separately before running the original notebook. Do not upload datasets unless you have permission to share them.
+
+### 4. Run tests
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+GitHub Actions also runs the unit tests and sample analysis on pushes and pull requests. A passing CI check validates the sample-data workflow; it does not validate the separately supplied full dataset.
