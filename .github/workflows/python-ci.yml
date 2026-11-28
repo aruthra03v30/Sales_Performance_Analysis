@@ -24,3 +24,7 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Run sample analysis
         run: python sales_analysis.py --input data/sample_sales.csv --output outputs
+      - name: Install notebook execution tools
+        run: python -m pip install nbconvert ipykernel
+      - name: Execute notebook with bundled sample data
+        run: jupyter nbconvert --to notebook --execute Sales_Performance_Analysis.ipynb --output /tmp/sales-executed.ipynb
