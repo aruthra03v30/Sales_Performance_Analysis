@@ -1,0 +1,9 @@
+Order_ID,Order_Date,Customer_ID,Region,Category,Product_Name,State,Sales
+O1001,05-01-2025,C001,West,Technology,Wireless Mouse,California,120.00
+O1002,12-01-2025,C002,East,Furniture,Office Chair,New York,250.00
+O1003,02-02-2025,C001,West,Technology,Keyboard,California,85.00
+O1004,18-02-2025,C003,South,Office Supplies,Notebook,Texas,25.00
+O1005,04-03-2025,C004,Central,Furniture,Desk Lamp,Illinois,75.00
+O1006,21-03-2025,C002,East,Technology,Monitor,New York,320.00
+O1007,10-04-2025,C005,South,Office Supplies,Printer Paper,Florida,40.00
+O1008,28-04-2025,C006,West,Furniture,Bookshelf,California,180.00
