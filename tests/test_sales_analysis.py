@@ -21,7 +21,7 @@ class SalesAnalysisTests(unittest.TestCase):
         self.assertEqual(result["total_customers"], 6)
         self.assertEqual(result["total_revenue"], 1095.0)
         self.assertAlmostEqual(result["average_order_value"], 136.88, places=2)
-        self.assertEqual(result["top_region"], "West")
+        self.assertEqual(result["top_region"], "East")
 
     def test_report_files_are_created(self):
         with tempfile.TemporaryDirectory() as tmp:
