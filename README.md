@@ -110,3 +110,7 @@ python -m unittest discover -s tests -v
 ```
 
 GitHub Actions also runs the unit tests and sample analysis on pushes and pull requests. A passing CI check validates the sample-data workflow; it does not validate the separately supplied full dataset.
+
+### Run the notebook from a fresh clone
+
+The notebook now runs with the included **synthetic** sample dataset, so you can demonstrate the workflow without downloading the original data. For the full project analysis, supply the original ZIP archive described above. The sample output must not be presented as the original dataset's findings.
