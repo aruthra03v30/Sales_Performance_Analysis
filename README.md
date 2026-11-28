@@ -1,3 +1,5 @@
+[![Sales Analysis CI](https://github.com/aruthra03v30/Sales_Performance_Analysis/actions/workflows/python-ci.yml/badge.svg)](https://github.com/aruthra03v30/Sales_Performance_Analysis/actions/workflows/python-ci.yml)
+
 # Sales Performance Analysis 📊
 
 A Python-based exploratory data analysis project using the Superstore Sales dataset to understand sales performance across regions, product categories, and time periods.
